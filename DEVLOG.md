@@ -1,5 +1,16 @@
 # DEVLOG — ux-research-coach skill
 
+## 2026-11-26 — End-to-end customer journey redesign
+
+- Added a redesign route alongside focusing on one client problem. Explicit requests for a current CJM, a
+  blueprint, or a review still route to the requested output. Detailed mapping formats live in `references/journey.md`.
+- The redesign guide connects the current journey to a proposed target from the client's trigger to completion. It
+  covers recovery paths, service dependencies at key handoffs, a first test and measures for a pilot. It includes
+  a path for sparse evidence and links the service design methods used.
+- Package and reference checks passed. Both installed links resolve to the edited files. Static review covered a
+  focus request, current CJM, a local blueprint, redesign from a supplied map, and a draft based on sparse evidence.
+  The isolated Codex catalogue check timed out during initialization.
+
 ## 2026-10-22 — Claude (Opus 5.5, orchestrating Sonnet answerers and Opus judges/reviewers in workflows) — Skill from the course «UX-дизайн и проектирование клиентского опыта»
 
 ### What we built

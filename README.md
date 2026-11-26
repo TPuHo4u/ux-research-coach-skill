@@ -7,8 +7,17 @@ client problem and a «Как мы можем…» question, writing a survey th
 CSI and CSAT, and testing a prototype with clients. Self-contained: all course knowledge lives in
 `skills/ux-research-coach/references/`.
 
+For client journey improvement, ask for either route directly.
+
+- **Фокусировка.** «По этим данным найди одно слабое место клиентского пути, с которого стоит начать». The skill
+  identifies the most consequential problem supported by the evidence, or suggests how to verify the priority.
+- **Перепроектирование пути.** «Перепроектируй путь клиента от первой заявки до получения результата». The skill
+  uses the current journey to draft a target flow, including important handoffs and ways to recover after a failure.
+  It proposes a first change to test and how to measure it. See the [redesign guide](skills/ux-research-coach/references/journey-redesign.md).
+
 - `skills/ux-research-coach/` — the skill (SKILL.md + references `interviews.md`, `analysis.md`, `journey.md`,
-  `metrics.md`). Symlinked from `~/.agents/skills/ux-research-coach` and `~/.claude/skills/ux-research-coach`.
+  `journey-redesign.md`, `metrics.md`). Symlinked from
+  `~/.agents/skills/ux-research-coach` and `~/.claude/skills/ux-research-coach`.
 - `dev/` — spec, test scenarios with criteria, baseline (no skill) and with-skill runs with judged verdicts, review
   notes, package gate (`bash dev/check.sh`).
 

@@ -1,6 +1,6 @@
 # Journey: service scenario, CJM, Service Blueprint
 
-Serves mode 3 (CJM) and mode 4 (Service Blueprint). Course content unless marked «вывод, не из курса».
+Serves mode 3 (CJM) and mode 4 (Service Blueprint). The practical output notes expand the course methods.
 
 ## 1. Service scenario and the two formulas
 
@@ -47,6 +47,13 @@ scenario do not. Counting only live contact with staff is a trap.
 the client's actions and tasks at each point; channels; emotions along the whole route. Technical means and
 employees' regulations are not CJM — they are Service Blueprint.
 
+**Practical output for mode 3.** Name the persona's relevant attributes and scenario. Show each touchpoint's
+description, channel, client action, task and need, and the emotion per respondent with a short quote or
+«нет данных». The +/0/− notation is a team convention. Add the owner of the touchpoint, or [?] if unknown. For more
+than six touchpoints, use one row per touchpoint. Record what the client did, saw, heard or felt. Put CRM details,
+formal deadlines and staff actions behind the line of visibility in the blueprint. A promise heard by the client
+can be recorded in their words.
+
 **Template rows** (one column per touchpoint, grouped by stages): этапы → точки контакта → описание точки контакта →
 канал взаимодействия с сервисом → что клиент делает → задача клиента в этой точке → эмоциональные впечатления клиента
 (a curve). Header: имя (persona), проект, дата. Understanding which task the client tries to solve at each point is a
@@ -58,6 +65,11 @@ to ideas: first find the cause of the failure. Mark the peaks too, and the «м�
 decides whether to trust the service or leave (вывод, не из курса). Course example: an application for contract approval goes to the archive after
 15 days and is filed again (four times) — emotions at the bottom.
 
+For each critical point, show the evidence and the sign of trouble, such as repetition, an unresolved question,
+waiting or confusion. Mark an inferred interpretation as [вывод] and scope the conclusions to the cases and data
+covered. Give counts as «у скольких из N с данными» when the source supports them. Close with the smallest useful
+check for the failure point and update the map as evidence comes in.
+
 **One scenario.** Several similar but different paths (site, app, branch) mixed in one map make it «размытый»: CJM,
 blueprint and project card then describe different processes. Choose one path for the map, or show the branches
 explicitly and say which one is studied (вывод, не из курса: a separate lane per channel).
@@ -65,8 +77,9 @@ explicitly and say which one is studied (вывод, не из курса: a sep
 **The template is not a holy grail.** It is support, not dogma. Keep the map on stickers: easy to change, remove,
 rewrite. A beautiful map is a pity to «spoil», so inaccuracies stay; new interview data are a reason to update it.
 
-**Facts and assumptions** (вывод, не из курса): mark each cell as seen in interviews or assumed; a CJM built «по
-мнению экспертов» without research is a trap — immersion starts from the scenario, the audience and the research plan.
+**Facts and assumptions.** Mark where each material claim comes from. Without interviews or equivalent user evidence,
+title the map as a hypothesis, sketch candidate touchpoints and channels, and leave emotions as «нет данных».
+Use the draft to focus interviews, observation or another check matched to the gap.
 
 **Steps of immersion:** choose the scenario and the client → identify all interaction channels → plan and run the
 research → describe all touchpoints with the client's eyes → find who is responsible for what inside the company,
@@ -105,8 +118,14 @@ scripts, policies; processes that affect the employee (training, onboarding).
    touchpoint but are invisible to the client. **One horizontal row = one process or set of actions; vertically it
    stands under the touchpoint the client named.**
 
-**Order:** first the CJM and its failure point, then the blueprint. Other tools do not replace it: the persona
-describes the client, the knowledge dump records what was heard and seen without interpretation.
+**Practical output for mode 4.** Put the client's steps around the failure or across the requested span in columns.
+Include what the client sees and does there. Align each front-line action and backstage process with the touchpoint it
+affects. For hypotheses about the cause, name whom to ask by team, what to ask or observe, and the smallest check from
+process records, observation, expert interviews or a survey. Update the blueprint after checking.
+
+**Relationship to other tools.** Anchor the blueprint to an observed or explicitly hypothesised client path. A draft
+CJM and blueprint may be developed in parallel when that makes the evidence gap clearer. For a target journey, use
+`journey-redesign.md` to identify which handoffs need a blueprint.
 
 **Traps:**
 - building the blueprint «по инструкциям» instead of interviewing internal experts; a regulation's deadline is a

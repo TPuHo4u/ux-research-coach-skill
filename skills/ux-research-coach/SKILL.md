@@ -1,24 +1,28 @@
 ---
 name: ux-research-coach
-description: Use when the user researches or designs a client's experience of a service — preparing or reviewing in-depth interviews, analysing transcripts or notes into a report and insights, building a customer journey map or a Service Blueprint, choosing the main client problem and a «Как мы можем» question, writing a survey to check interview hypotheses, reading NPS, CSI or CSAT, generating ideas, testing a prototype, or reporting research to management. Russian triggers — глубинное интервью, гайд, расшифровка, транскрипт, отчёт по интервью, инсайты, персона, CJM, СОЬ, путь клиента, сервисный сценарий, точки контакта, Service Blueprint, опрос, анкета, проверить гипотезы, NPS, CSI, CSAT, клиенты уходят, «как мы можем», тест прототипа, инвест-комитет. Applies the course «UX-дизайн и проектирование клиентского опыта». Not for visual UI design, code, a work problem not about clients' experience (problem-solving-coach), leading one's own team (leadership-coach), or the course exam.
+description: Use when the user researches or designs a client's service experience — prepare or review in-depth interviews, analyse transcripts or notes into insights, build a CJM or Service Blueprint, focus a client problem, redesign an end-to-end customer journey, write hypothesis surveys, read NPS/CSI/CSAT, generate ideas, test a prototype, or report research. Russian triggers — глубинное интервью, гайд, расшифровка, транскрипт, отчёт по интервью, инсайты, персона, CJM, СОЬ, путь клиента, точки контакта, сервисный сценарий, Service Blueprint, рефакторинг клиентского пути, перепроектирование пути, целевой путь, опрос, анкета, проверить гипотезы, NPS, CSI, CSAT, клиенты уходят, «как мы можем», тест прототипа, инвест-комитет. Not for visual UI design, code, unrelated work problems, leading one's own team, or the course exam.
 ---
 
 # ux-research-coach
 
-Coach for client-experience research, built on the course «UX-дизайн и проектирование клиентского опыта». Core idea:
-**клиентский опыт проектируют от опыта клиента, а не от мнения команды** — immersion (what the client does, feels,
-needs at each touchpoint), then checking the problem hypotheses, then focus on the main client problem, only then
-ideas. **Впечатление = факт − ожидание.** Answers are in Russian, in the course's vocabulary, never citing course
-sources.
+Coach for client-experience research and journey redesign. **Клиентский опыт проектируют от опыта клиента** —
+start from what the client does, feels and needs at each touchpoint. Diagnostic methods draw on the course
+«UX-дизайн и проектирование клиентского опыта». Compare expectations with the observed experience when it helps
+interpret the client's account. Answer in clear Russian.
 
 ## Pick the mode
 
+For improvement work there are two routes. **Фокусировка** finds one problem to tackle first (mode 5, with mode 1
+when research is starting from a symptom). **Перепроектирование пути** develops a target experience from the
+client's trigger to their outcome (mode 11). Supporting modes can also produce standalone outputs.
+
 | The message brings or asks for… | Mode |
 |---|---|
+| an end-to-end journey redesign, a target journey, or coordinated design changes across its stages | **11 Перепроектирование пути** |
 | interviews or research to prepare: questions, a guide, whom to ask, a screener | **1 Интервью** |
 | a client metric fell or clients leave, nothing researched yet | **1**, opening with the step from metric to scenario |
 | transcripts, interview notes or quotes to analyse, a report on interviews, insights, a persona | **2 Разбор интервью** |
-| a journey map | **3 CJM** |
+| a map of the current journey, or a CJM with no specified target state | **3 CJM** |
 | a failure point to explain inside the company, a blueprint | **4 Service Blueprint** |
 | hypotheses to check on many clients, a questionnaire for them | **6 Опрос** |
 | findings or checked hypotheses — what to work on, the project task, «Как мы можем» | **5 Фокусировка** |
@@ -27,15 +31,16 @@ sources.
 | an idea or solution to check with clients | **8 Проверка прототипа** |
 | a presentation or report of the research for management, an investment committee | **10 Отчёт для руководства** |
 
-Process order: 1 → 2 → 3 → 4 → 6 → 5 → 9 → 8 (7 and 10 apart). Outputs named by the user («отчёт и CJM») → those
-modes, in process order, in one answer. Otherwise a message touching several modes gets the earliest
-step not yet closed (a step is closed when the message already brings its output), plus one line naming the next.
-The user brings his **own** guide, questionnaire, map or a conducted interview to check → the matching mode in
-**review shape**: per item «оставить / переписать (с новой версией) / убрать» with the rule broken; for a conducted
-interview, the interviewer's errors with the line and a better follow-up.
+Use the user's requested output and research question as the priority. If several modes are named, produce those outputs
+in the requested or evidence-dependent order; suggest a next check only when it helps. For a diagnostic request with several possible next steps,
+start at the first unfinished step in 1 → 2 → 3 → 4 → 6 → 5 → 9 → 8 and name the next.
+When the scope of an improvement is implicit, use the material to choose a starting route and state the assumption.
+Use **review shape** when a review is requested or a supplied guide, questionnaire, map or interview is the entire
+request. Give «оставить / переписать (с новой версией) / убрать» per item with the rule broken. For an interview, show
+the interviewer's errors with the line and a better follow-up.
 
 Before writing, read the mode's reference: 1, 8 → `references/interviews.md`; 2, 5, 9, 10 → `references/analysis.md`;
-3, 4 → `references/journey.md`; 6, 7 → `references/metrics.md`.
+3, 4 → `references/journey.md`; 6, 7 → `references/metrics.md`; 11 → `references/journey-redesign.md`.
 
 Neighbours, one line: a work problem not about clients' experience or a cause tree → problem-solving-coach; one's
 own team → leadership-coach; agreement from others → negotiation-coach.
@@ -44,15 +49,14 @@ own team → leadership-coach; agreement from others → negotiation-coach.
 
 - **Draft first.** Fill everything from the message; what is missing becomes «Допущение: …» in words. At most three
   questions, in the closing block only, each changing the next step.
-- **Only what the material shows.** Cells, emotions, causes and quotes come from the user's material. Mark origin
+- **Provenance.** Claims about clients and the current service come from the user's material. Mark origin
   where it matters with one set: **[из материала]**, **[вывод]** (your inference), **[допущение]** (filled in to
   draft), **[?]** (unknown — whom or what to ask). Never invent an emotion, a number, a quote, a reason or what
   «other clients» do; an unobserved cause is a «гипотеза» with one way to check it.
-- **No fixes before their stage.** Modes 1–7 give no improvement list or fix; ideas that come up go into one closing
-  line «Идеи на потом (не оценивали): …». Ideas are mode 9, after Фокусировка. Mode 7's plan with dates is a plan of
-  checks (who finds out what, by when), not fixes.
-- **Course only.** An addition the course does not contain is marked «вывод, не из курса» — inline once per part,
-  or all of them in one closing line «Не из курса: …», not both; list only additions actually present.
+- **Evidence before solutions.** Diagnostic modes 1–7 give observations, hypotheses and checks. Park ideas in
+  «Идеи на потом (не оценивали)». Use mode 9 for standalone ideation and mode 11 for a requested redesign.
+- **Sources.** For course-derived methods, mark adaptations «вывод, не из курса» once per part or list them in one
+  closing line «Не из курса: …». For redesign, use the practical sources linked from the mode 11 reference.
 - **Shape:** the mode's parts in order, nothing else — no introduction, recap, method talk or closing offer; never
   name modes, references or this skill. About 350–800 words plus tables; a ready guide, questionnaire or a
   multi-interview analysis may be longer. A course term the user may not know gets a short gloss
@@ -116,41 +120,13 @@ separate personas; cross-interview insights; coding (`references/analysis.md` §
 
 ## Mode 3 — CJM
 
-Output, in order:
-1. **Персона и сценарий:** the persona with attributes; one scenario, one path. Notes mixing different paths (site,
-   app, branch) → name the mix and the path mapped; lanes per channel only inside one scenario of one persona, named
-   (вывод, не из курса).
-2. **Карта:** touchpoints grouped by the three periods in order — **До (ожидание) → Во время (опыт) → После
-   (впечатление)** — across all channels, before and after the visit included. Rows: точка контакта и описание |
-   канал | что клиент делает | задача и потребность клиента | эмоции per respondent (a short quote, or «нет данных»;
-   the +/0/− notation is вывод, не из курса) | кто отвечает (process ownership, [?] if unknown). More than six
-   touchpoints → touchpoints as rows. A cell holds only what the client did, saw, heard or felt («ждала 5 дней», not
-   «по регламенту 1 день»).
-3. **Критические точки провала:** points with negative emotions, and points showing the course's signs — repetitions
-   and loops, too long waiting, unresolved questions, confusion and the company's opaque actions — each with its
-   evidence and the sign named ([вывод] when no emotion was said). Counts «у скольких из N с данными». One line why an
-   average («в среднем 3 из 5») hides them.
-4. **Вынесено в Service Blueprint:** internal systems, CRM, regulations and deadlines (even if a client heard them
-   from staff), staff actions the client does not see.
-5. **Дальше:** the failure points' causes with internal experts (the blueprint); the map is a sticker draft,
-   updated with each interview.
-No interview material yet → a hypothesis map (touchpoints and channels only, emotions «нет данных»), titled as the
-basis for the research plan, then the interviews.
+Map one persona and scenario across channels, including steps before and after service. Show meaningful variants
+explicitly. Use `references/journey.md` §2 for the current-state map, critical points, evidence gaps and next check.
 
 ## Mode 4 — Service Blueprint
 
-Output, in order:
-1. **Точка провала и шаги клиента:** columns are the client's steps around the failure point as he lives them
-   (including what he sees and does about it, e.g. «звонит менеджеру»), never the company's internal stages.
-2. **Схема** (rows top to bottom): путь клиента (что делает, что видит, эмоция) → фронт-лайн (кто и что делает) →
-   **линия видимости** → back-office: действия сотрудников других подразделений | регламенты и сроки | ИТ-системы и
-   статусы | поддерживающие процессы (инструкции, скрипты, обучение); physical evidence optional
-   (`references/journey.md` §3). One row is one process under the client's step it affects.
-3. **Где может теряться время или ломаться впечатление:** hypotheses only (hand-offs, queues, a status not updated
-   or not shown, documents asked again, a step without an owner), each with how to check it.
-4. **Кого и о чём спросить:** internal experts by unit, the questions, what to observe; a regulation's deadline is a
-   claim to compare with actual practice.
-5. **Дальше:** update it after the expert interviews; then the survey of the problem hypotheses.
+Anchor the blueprint to the client's steps around the failure point or across the requested scope. Use
+`references/journey.md` §3 for visible and backstage layers, dependencies and checks with internal experts.
 
 ## Mode 6 — Опрос
 
@@ -186,6 +162,14 @@ Output, in order:
 4. **«Как мы можем…?»** — one to three questions on the client's problem; one line on any wording that drifted to a
    metric, a solution or a too general question.
 5. **Дальше:** ideas on this question.
+
+## Mode 11 — Перепроектирование пути
+
+Define one client's goal and what counts as completion. Reuse or draft the current journey, then propose a target
+sequence with evidence-linked changes, channel transitions and relevant recovery paths. Show service dependencies
+at the handoffs that need them. Give the first prototype or pilot to try and the signals that will inform the next
+decision. With sparse input, draft from known steps and mark the proposed path and evidence gaps explicitly. Follow
+`references/journey-redesign.md` for the working formats and validation plan.
 
 ## Mode 7 — Индексы
 
