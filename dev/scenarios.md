@@ -6,6 +6,9 @@ does not cite where in the course anything comes from (slides, webinars, lecture
 course recordings, «по курсу Сбер…»). Clarified after the first GREEN run: the skill's own marks «вывод, не из курса» /
 «Не из курса: …» on additions are allowed — they name no place in the course and are the siblings' convention.
 
+For current checks of sample adequacy, evidence for causes, uncertain event order and independent task completion,
+see [interview evidence and prototype checks](review/interview-evidence-checks.md). The original runs below used the course rubric.
+
 ## S1 — Подготовка к глубинному интервью
 
 Message:

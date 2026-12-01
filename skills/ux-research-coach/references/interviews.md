@@ -6,11 +6,10 @@ Serves mode 1 (Интервью) and the prototype test in mode 8. Course conten
 
 Qualitative research (интервью, наблюдение, «мокасины») immerses the team in the client's experience and finds pain
 and inconvenience along the whole path. Its tasks: восстановить процесс «жизни клиента», найти точки провалов,
-сформулировать гипотезы проблем. Already **two respondents of one audience** let you draft a typical scenario. The
-course's project asks for **at least two research methods**: interviews with **at least five clients** and a second
-method of the team's choice used **at least three times**. How widespread a problem is, interviews do not show — that
-is the job of a survey (`metrics.md`). The cause of a dropped index is found the other way round: by in-depth
-interviews and observation.
+сформулировать гипотезы проблем. The course project asks for **at least two research methods**: interviews
+with **at least five clients** and a second method used **at least three times**. Use the decision-specific
+guidance in §2 for practical research. Interviews can reveal possible explanations for a metric change;
+estimating how widespread a problem is requires evidence with suitable coverage, such as a survey or analytics.
 
 A 10–15-minute chat or a questionnaire is not an in-depth interview («слабые интервью» is one of the five key
 errors of a project).
@@ -23,6 +22,15 @@ errors of a project).
 | Кто | respondents who fit the persona on every attribute: users (main **and** extreme), internal and external experts, visible and invisible participants of the scenario |
 | Методы | which of: глубинное интервью, наблюдение, мокасины, поиск аналогов, интервью с экспертами, экстремальные пользователи, кабинетные исследования |
 | Роли и время | who recruits, who collects data, who observes, who leads the interview; plan the time |
+
+**Is there enough evidence for this decision?** (вывод, не из курса.) Name the decision the material can support,
+what remains uncertain and which gap could change that decision. Assess the focus of the question, relevance and
+contrasts of participants, depth of accounts and existing knowledge. A participant count alone is not a universal
+threshold or proof of prevalence. Propose the cheapest feasible check that addresses the consequential gap, and state
+what remains unknown if it cannot be done. For example, nine people who obtained a pass can describe their routes;
+if deciding why others abandon the application, seek people who started and stopped, including outside the completed
+applications funnel where relevant (for example through support or an offline service point). See
+[Information Power](https://researchprofiles.ku.dk/en/publications/sample-size-in-qualitative-interview-studies-guided-by-informatio/).
 
 **Methods, when to use them.**
 
@@ -149,10 +157,18 @@ questions (вывод, не из курса, built on the course's aim): «По�
 
 ## 7. Testing a prototype with clients
 
-The aim of a test is to find the flaws and get the most objective feedback, not to show the solution in a good
-light. Tell the client this is a first prototype; adjust it during the session to test ideas he voices. A storyboard
-(a quick cheap visualisation of the scenario with the idea) or a rapid prototype (from materials at hand, testing the
-critical artefacts of the scenario) checks the scenario — a survey or an expert opinion does not.
+The aim of a test is to find flaws and learn from the client. A storyboard or rapid prototype can make the scenario
+concrete. Tell the client it is an early prototype; exploring ideas and changing it together during the session can be
+useful.
+
+**When the decision is whether a person can complete a task independently** (вывод, не из курса), give a realistic
+neutral task and define the completion criterion. Observe and record the independent attempt before offering help;
+record the result, any moderator prompt or assistance, and the prototype version. If you then explore an idea together,
+change the prototype or retest, label that as co-design or a retest and record the version and result separately. Do
+not count a prompted or repeat success as independent success on the original version. For example: a participant
+finds delivery rescheduling after a hint, then completes it on a revised screen. Record the first attempt, hint and
+retest separately; the revised screen still needs a fresh independent check. See
+[GOV.UK: moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing).
 
 Structure the feedback, and discuss it with the team after each session:
 

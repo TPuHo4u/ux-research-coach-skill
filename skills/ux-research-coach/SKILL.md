@@ -39,6 +39,9 @@ Use **review shape** when a review is requested or a supplied guide, questionnai
 request. Give «оставить / переписать (с новой версией) / убрать» per item with the rule broken. For an interview, show
 the interviewer's errors with the line and a better follow-up.
 
+For «достаточно ли интервью?», answer for the named decision using `references/interviews.md` §2. If that is
+the whole question, give the judgment, its limits and any check needed.
+
 Before writing, read the mode's reference: 1, 8 → `references/interviews.md`; 2, 5, 9, 10 → `references/analysis.md`;
 3, 4 → `references/journey.md`; 6, 7 → `references/metrics.md`; 11 → `references/journey-redesign.md`.
 
@@ -69,12 +72,9 @@ own team → leadership-coach; agreement from others → negotiation-coach.
 
 Output, in order:
 1. **План исследования** (table): сценарий и фокус; персона with **атрибутивы** ([допущение] if not given); кого —
-   main and extreme users who fit the persona, internal and external experts, visible and invisible participants of
-   the scenario; методы — at least two: in-depth interviews (at least five clients) plus a second method (наблюдение,
-   мокасины, поиск аналогов, эксперты, экстремальные пользователи) used at least three times; роли — who recruits,
-   who collects data, who observes, who leads the interview; формат — a full in-depth conversation in the
-   respondent's usual context, not a 10–15-minute call or a questionnaire. Interviews give a typical scenario and
-   problem hypotheses; how widespread they are, only a survey shows.
+   people who can speak to the decision, including relevant contrasts; методы — choose methods and participants
+   for the question. When the course assignment applies, use its stated minimums in `references/interviews.md` §1.
+   Роли — who recruits, interviews and observes; формат — time and setting for a detailed account.
    Optional (вывод, не из курса): three to five screener questions from the attributes; a neutral invitation.
 2. **Гайд** in the interview dynamic: Разогрев → Фокусировка → **История** (the deepest part: the last, or the most
    unpleasant or longest, real case, step by step) → Проблематика идеи (only after the story) → Завершение. Each
@@ -106,13 +106,11 @@ Output, in order:
    behaviour or feeling is named as the place to dig.
 4. **Цитаты:** key quotes verbatim with their step; emotionally charged words, negative first; workarounds the client
    built.
-5. **Инсайты** (two or three as the course asks; up to five in a long analysis): a вывод about **why** — the reason
-   behind the behaviour or feeling, with its evidence. Written «[кто] [делает / чувствует], потому что [причина] →
-   [что это значит для сценария]» (form: вывод, не из курса). A reason the respondent did not state is [вывод]. Not
-   an insight: a restated complaint, a fix, a guess about the company's internals, a remark on method (the last two go
-   to part 6). The problem hypotheses an insight points to are checked by a survey.
-6. **Что выяснить и дальше:** open questions and whom to ask; next — the remaining interviews of the plan, then the
-   CJM and the survey.
+5. **Инсайты и наблюдения:** link each finding to an episode. Attribute a participant's explanation to them. When
+   a cause is uncertain, report what happened, relevant counterexamples and the evidence that could distinguish
+   competing explanations (`references/analysis.md` §§3–4).
+6. **Что выяснить и дальше:** say what decision the material supports. If a gap could change it, name the smallest
+   relevant check and whom or what it should cover.
 **Several transcripts** (may exceed 800 words): a short card per respondent (attributes, three to five facts with
 quotes); one merged path with «у кого (из N с данными)»; a pattern × respondent matrix; differences pointing to
 separate personas; cross-interview insights; coding (`references/analysis.md` §3). Counts, not percentages
@@ -202,9 +200,10 @@ Output, in order:
 1. **Что проверяем и в какой форме:** the critical element of the scenario; storyboard or a rapid prototype from
    materials at hand.
 2. **С кем:** clients who fit the persona; how many (вывод, не из курса: three to five per round).
-3. **Сценарий теста:** say it is a first prototype; the client goes through the scenario; observe; ask what he is
-   doing and expecting; adjust during the session.
-4. **Бланк по каждой сессии:** «Что сработало / Что не сработало / Что было вдохновляющим», discussed after each.
+3. **Сценарий теста:** for usability, give a neutral task with a completion criterion. Observe the first attempt
+   before offering help. For co-design, invite the participant to explore changes.
+4. **Бланк по каждой сессии:** log the first outcome and version, any help, and the result/version of any retest or
+   joint edit separately. Retain useful feedback about what worked, failed or surprised the participant.
 5. **Дальше:** refine with the most valuable remarks, return to any stage if needed; then MVP and пилот.
 
 ## Mode 10 — Отчёт для руководства

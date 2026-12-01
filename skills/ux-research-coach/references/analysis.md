@@ -37,34 +37,34 @@ Put on stickers **everything** heard, learnt, seen and found inspiring — this 
    questions, missing functionality; confusion and the company's opaque actions; pain points. Workarounds the client
    built (screenshots, notes, a personal contact) show a barrier he has learnt to overcome.
 4. **Quotes.** Keep the client's own words, verbatim, with the step they belong to.
-5. **Several transcripts — coding** (вывод, не из курса; a standard qualitative-analysis technique that structures the
-   выгрузка знаний): **open coding** — mark the key fragments and give each a short code (theme), keeping verbatim
-   quotes; **axial coding** — group the codes into categories and look for links and cause-and-effect chains between
-   them; **selective coding** — find the central theme of the scenario and state the insights. Keep for every
-   category which respondents it comes from.
-6. **Status of conclusions.** Interviews give insights and **problem hypotheses** («гипотезы проблем») about the
-   scenario; two respondents of one audience already let you draft a typical scenario; the project's norm is at least
-   five interviews. The problem hypotheses are confirmed or refuted by a survey — without it a problem may turn out
-   to be a fantasy or one person's problem.
+5. **Compare cases (вывод, не из курса).** Code relevant passages, keep the link to each participant and episode, and compare how
+   the same theme plays out across cases. For an important pattern, look for an exception and for interviews
+   where the subject never came up. A participant-by-theme matrix can keep these differences visible.
+   [Gale et al., Framework Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC3848812/)
+6. **What the material supports (вывод, не из курса).** State what the evidence allows the team to decide. When a material question
+   remains open, use `interviews.md` §2 to choose the next source or participant group.
 
 ## 4. Insight
 
-**Инсайт — это открытие: почему что-то происходит, что является первопричиной** (also called «вывод»). It is not a
-hypothesis and not a pain point. A pain point says *what* hurts («клиент долго ждёт»); an insight says *why the
-behaviour or the feeling is the way it is* — the reason the client acts so.
+In a course assignment, «инсайт» explains why something happens. If the accounts establish only what happened,
+call it «наблюдение», state which explanation is open and retain the observation in the report.
 
-A good insight is:
-- **Информативный** — sheds light on what people really want;
-- **Вдохновляющий** — motivates the team to act («готовы бежать и что-то делать»);
-- **Запоминающийся** — short, capacious, easy to share.
+**Practical reporting (вывод, не из курса).** A useful finding can change how the team understands the experience
+even when its cause is unknown. For a consequential claim:
 
-A useful written form (вывод, не из курса): «[Кто] [что делает / чувствует], потому что [причина, найденная в
-интервью] — [что из этого следует для сценария]». When the insight is about an unmet need, another form works:
-«[Кто] нуждается в [потребность], потому что [причина], но сейчас [барьер]» (вывод, не из курса). Each insight points
-to the quotes and steps it rests on.
+- Link the action or experience to the episode and source. Attribute a stated reason to the person who gave it.
+- If another case challenges the explanation, describe the circumstances and narrow the claim accordingly.
+- Label the team's explanation as a hypothesis and name a check that could distinguish it from a plausible
+  alternative. Leave the cause open when the evidence cannot distinguish them.
 
-The course contrast: an insight is not a hypothesis and not a pain point. Also not an insight (вывод, не из курса): a
-solution («нужно push-уведомление»), a guess about the company's internals, a remark on research method, a statistic.
+For example, «не заметил сообщение» supports a finding about what that participant noticed. To investigate a
+possible delivery failure, check what the available delivery record actually measures. Phrase «потому что» as an
+attributed account or use it for a causal explanation when the evidence warrants it.
+
+For a report, keep the course's useful writing criteria: **информативный, вдохновляющий, запоминающийся**.
+Select findings that help the reader understand the experience and act on it. Keep proposed fixes in the ideas
+section. When a course assignment asks for a specific number of insights, select supported findings and flag
+any gaps in the material.
 
 ## 5. Persona model
 

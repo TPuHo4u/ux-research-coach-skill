@@ -8,9 +8,9 @@ Serves mode 6 (Опрос) and mode 7 (Индексы). Course content unless ma
 |---|---|---|
 | Methods | интервью с экспертами, экстремальные пользователи, наблюдение, поиск аналогов, мокасины, глубинные интервью | NPS, CSI, CSAT, обращения, ГВК, FCR, опросы различного формата |
 | Tasks | восстановить процесс «жизни клиента»; найти точки провалов; сформулировать гипотезы проблем | проверить проблему (гипотезу) на всей целевой аудитории; подтвердить значимость; оценить периодичность |
-| Volume | from 2 respondents of one audience a typical scenario can be drafted | relevant only on large volumes: not less than 5% of the audience |
+| Volume | judge depth and participant coverage for the decision (`interviews.md` §2) | relevant only on large volumes: not less than 5% of the audience |
 
-Quantitative methods «снимают» the impression; why it dropped is found by in-depth interviews and observation.
+Quantitative methods «снимают» the impression; interviews and observation can suggest explanations for a decline, to be checked against the evidence.
 A satisfaction survey and the indices are quantitative, not qualitative. ГВК — «голос внутреннего клиента», a survey of
 internal clients on the CSI principle. FCR is only named in the course (вывод, не из курса: first contact
 resolution — the share of requests solved at the first contact).

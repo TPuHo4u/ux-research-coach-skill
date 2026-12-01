@@ -6,6 +6,11 @@
   and stage-specific counts. An optional highlighted individual route supports comparison with a transcript.
 - The package check passed. In a synthetic nine-interview trial, the installed skill reported three callers among
   five known status journeys, distinguished one confirmed exit, and kept four outcomes unknown.
+- Extended the skill to attribute causal explanations, judge interview coverage for a decision, reconstruct
+  disputed event order, and record unaided, assisted and repeat prototype attempts by version.
+- The release candidate passed the package gate and [three synthetic exercises](dev/review/interview-evidence-checks.md)
+  covering those four changes. A fourth exercise checked the course and workplace wording for an unknown cause.
+  The installed variant also passed its package gate.
 
 ## 2026-11-26 — End-to-end customer journey redesign
 

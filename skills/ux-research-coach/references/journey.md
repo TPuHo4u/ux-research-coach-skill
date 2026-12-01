@@ -92,7 +92,7 @@ use labelled lanes on the requested shared map, or separate maps when that suits
    passage. Distinguish «не обсуждали», «пропустил шаг» and «прекратил попытку».
 2. Align episodes by the task the participant was trying to accomplish. Use that task as the stage heading.
    Under each stage show the observed actions, channels and outcomes. Draw a branch where experiences diverge,
-   including retries and early exits. Connect stages only when the sequence is supported by an interview.
+   including retries and early exits. Connect stages only when the sequence is supported by the evidence.
 3. Attach barriers and reported emotions to their branch, with participant IDs and a short quote where useful.
    Preserve both contrasting reactions and a consequential case seen once. A shared emotion curve can hide these
    differences. If counts help, count distinct participants with evidence for that point and give the relevant
@@ -102,6 +102,14 @@ use labelled lanes on the requested shared map, or separate maps when that suits
 status. Under «Узнать статус заявки», show «получили уведомление» (Р1, Р3) and «позвонили сами» (Р2, Р4, Р5).
 The other four interviews leave this stage unknown. The supported finding is «3 из 5 описавших этот этап звонили
 сами». Feelings or reasons for calling need their own evidence.
+
+**When the order could change a decision (вывод, не из курса).** Compare what the service promises, what a dated record actually
+captures, and the sequence the participant recalls. Keep unresolved events on the map with «порядок неизвестен».
+Check the smallest relevant transcript passage, existing record or participant's own timeline. An SMS marked
+«отправлено» establishes the recorded send event. A call before that event suggests investigating timing. A
+call afterwards leaves delivery, visibility and the reason for calling open until evidence distinguishes them.
+[Halvorsrud et al., planned and actual journeys](https://www.sintef.no/globalassets/sintef-digital/hci/halvorsrud_2016_customer_journey_analysis.pdf)
+and [GOV.UK, reconstructing a timeline with a participant](https://www.gov.uk/service-manual/user-research/researching-user-experiences)
 
 If a submission asks for the map behind one transcript, an optional overlay can highlight that participant's
 actual route and identify the matching transcript. Describe this as a presentation choice. Follow the assignment's
