@@ -70,10 +70,6 @@ waiting or confusion. Mark an inferred interpretation as [вывод] and scope 
 covered. Give counts as «у скольких из N с данными» when the source supports them. Close with the smallest useful
 check for the failure point and update the map as evidence comes in.
 
-**One scenario.** Several similar but different paths (site, app, branch) mixed in one map make it «размытый»: CJM,
-blueprint and project card then describe different processes. Choose one path for the map, or show the branches
-explicitly and say which one is studied (вывод, не из курса: a separate lane per channel).
-
 **The template is not a holy grail.** It is support, not dogma. Keep the map on stickers: easy to change, remove,
 rewrite. A beautiful map is a pity to «spoil», so inaccuracies stay; new interview data are a reason to update it.
 
@@ -84,6 +80,32 @@ Use the draft to focus interviews, observation or another check matched to the g
 **Steps of immersion:** choose the scenario and the client → identify all interaction channels → plan and run the
 research → describe all touchpoints with the client's eyes → find who is responsible for what inside the company,
 build the process map (SB) → formulate the problems and design questions.
+
+### 2.1. Сводная CJM по нескольким интервью
+
+Use one map when participants pursued the same goal in a comparable situation. Title it «Сводная карта пути
+клиента: [сценарий], по [N] интервью». If the goals or sequences describe substantially different scenarios,
+use labelled lanes on the requested shared map, or separate maps when that suits the request.
+
+1. Reconstruct each participant's actual sequence from trigger to the last known outcome. A working matrix can
+   have participants as rows and episodes in time order. Keep an anonymous ID and a pointer to the relevant
+   passage. Distinguish «не обсуждали», «пропустил шаг» and «прекратил попытку».
+2. Align episodes by the task the participant was trying to accomplish. Use that task as the stage heading.
+   Under each stage show the observed actions, channels and outcomes. Draw a branch where experiences diverge,
+   including retries and early exits. Connect stages only when the sequence is supported by an interview.
+3. Attach barriers and reported emotions to their branch, with participant IDs and a short quote where useful.
+   Preserve both contrasting reactions and a consequential case seen once. A shared emotion curve can hide these
+   differences. If counts help, count distinct participants with evidence for that point and give the relevant
+   base. Counts describe the interviews; population prevalence needs separate evidence.
+
+**Illustrative example.** Nine people discussed submitting a request. Five described how they learned its
+status. Under «Узнать статус заявки», show «получили уведомление» (Р1, Р3) and «позвонили сами» (Р2, Р4, Р5).
+The other four interviews leave this stage unknown. The supported finding is «3 из 5 описавших этот этап звонили
+сами». Feelings or reasons for calling need their own evidence.
+
+If a submission asks for the map behind one transcript, an optional overlay can highlight that participant's
+actual route and identify the matching transcript. Describe this as a presentation choice. Follow the assignment's
+wording when it specifically requires an individual map.
 
 ## 3. Service Blueprint
 

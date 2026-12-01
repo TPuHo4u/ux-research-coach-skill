@@ -1,5 +1,12 @@
 # DEVLOG — ux-research-coach skill
 
+## 2026-12-01 — Consolidated current journeys across interviews
+
+- Added a workflow for one shared CJM that preserves each participant's path, branching outcomes, evidence gaps
+  and stage-specific counts. An optional highlighted individual route supports comparison with a transcript.
+- The package check passed. In a synthetic nine-interview trial, the installed skill reported three callers among
+  five known status journeys, distinguished one confirmed exit, and kept four outcomes unknown.
+
 ## 2026-11-26 — End-to-end customer journey redesign
 
 - Added a redesign route alongside focusing on one client problem. Explicit requests for a current CJM, a

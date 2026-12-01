@@ -120,8 +120,9 @@ separate personas; cross-interview insights; coding (`references/analysis.md` §
 
 ## Mode 3 — CJM
 
-Map one persona and scenario across channels, including steps before and after service. Show meaningful variants
-explicitly. Use `references/journey.md` §2 for the current-state map, critical points, evidence gaps and next check.
+Map the current scenario across channels, including steps before and after service. For a requested «сводная CJM»
+or «общая карта по всем интервью», use the cross-interview method in `references/journey.md` §2.1. For one
+participant, trace that person's experience using §2.
 
 ## Mode 4 — Service Blueprint
 
