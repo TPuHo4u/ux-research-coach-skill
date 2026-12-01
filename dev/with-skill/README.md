@@ -1,4 +1,7 @@
-# GREEN — with the skill (2026-10-22, fresh Sonnet agents that read the skill by path)
+# GREEN — historical with-skill runs (2026-10-22, fresh Sonnet agents that read the skill by path)
+
+> These runs target the former course-context contract. They are retained as historical evidence; current general-scope
+> acceptance is in `../review/practical-interview-matrix.md`.
 
 Same six messages as RED; one independent judge per answer on the criteria in ../scenarios.md (partial = not met).
 Round 1 answers and verdicts are in round1/; round 2 (after the review fixes) is in this folder.

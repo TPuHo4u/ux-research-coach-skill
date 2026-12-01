@@ -1,16 +1,18 @@
 # Journey: service scenario, CJM, Service Blueprint
 
-Serves mode 3 (CJM) and mode 4 (Service Blueprint). The practical output notes expand the course methods.
+Serves mode 3 (CJM) and mode 4 (Service Blueprint). Use it as a practical mapping reference; course-derived examples
+are optional background, not universal requirements.
 
-## 1. Service scenario and the two formulas
+## 1. Service scenario and expectations
 
-**Сервисный сценарий** — the client's path through all touchpoints of interaction with a service (course example: a
+**Сервисный сценарий** — the client's path through all touchpoints of interaction with a service (optional example: a
 trip from dreaming of a holiday to the review after returning). It is formulated **from the client's position**, to
 find the critical points where the impression fails. It is not a front-line employee's regulation and not the
 stages of a project.
 
-**Впечатление клиента = Факт − Ожидание.** The rating is set not by the fact alone but by how it meets the
-expectation.
+When mapping a service, compare the person's expectation with the observed experience. This is an optional heuristic for
+asking what shaped the impression, not a mathematical equation or universal rating rule; check both sides in the user's
+evidence.
 
 | Situation | What to do |
 |---|---|
@@ -31,7 +33,7 @@ creates the impression. Touchpoints are where the client meets the company, not 
 client's actions and the products used, with all the emotions and barriers he meets while using the service. Not just
 «the process of using a product» and not «steps from the application to getting the service».
 
-**Three periods, in this order:**
+**A common three-period grouping (use when it fits the scenario):**
 
 | Period | What forms |
 |---|---|
@@ -59,16 +61,15 @@ can be recorded in their words.
 (a curve). Header: имя (persona), проект, дата. Understanding which task the client tries to solve at each point is a
 huge potential for changing the scenario. A «Process ownership» row («кто и за что отвечает») links to the blueprint.
 
-**Emotions** are there to find the **critical failure points**: points with negative emotions are marked as
-improvement zones. Emotions are **not averaged** — an average hides exactly those points — and the team does not run
-to ideas: first find the cause of the failure. Mark the peaks too, and the «моменты истины» — points where the client
-decides whether to trust the service or leave (вывод, не из курса). Course example: an application for contract approval goes to the archive after
-15 days and is filed again (four times) — emotions at the bottom.
+**Emotions** are there to find the **critical failure points**: points with negative emotions can be marked as
+improvement zones. Emotions are **not averaged** when an average would hide a critical point, and the team should not
+run to ideas before understanding the cause of a failure. Mark the peaks too, and the «моменты истины»—points where the
+client decides whether to trust the service or leave. Optional example: an application for contract approval goes to
+the archive after 15 days and is filed again; the repeated loop is the evidence to investigate.
 
 For each critical point, show the evidence and the sign of trouble, such as repetition, an unresolved question,
 waiting or confusion. Mark an inferred interpretation as [вывод] and scope the conclusions to the cases and data
-covered. Give counts as «у скольких из N с данными» when the source supports them. Close with the smallest useful
-check for the failure point and update the map as evidence comes in.
+covered. Close with the smallest useful check for the failure point and update the map as evidence comes in.
 
 **The template is not a holy grail.** It is support, not dogma. Keep the map on stickers: easy to change, remove,
 rewrite. A beautiful map is a pity to «spoil», so inaccuracies stay; new interview data are a reason to update it.
@@ -77,9 +78,9 @@ rewrite. A beautiful map is a pity to «spoil», so inaccuracies stay; new inter
 title the map as a hypothesis, sketch candidate touchpoints and channels, and leave emotions as «нет данных».
 Use the draft to focus interviews, observation or another check matched to the gap.
 
-**Steps of immersion:** choose the scenario and the client → identify all interaction channels → plan and run the
-research → describe all touchpoints with the client's eyes → find who is responsible for what inside the company,
-build the process map (SB) → formulate the problems and design questions.
+**One possible mapping route:** choose the scenario and the client → identify interaction channels → plan and run the
+research → describe touchpoints with the client's eyes → find who is responsible for what inside the company → build a
+process map (SB) when needed → formulate problems and design questions. Adapt the route to the decision and evidence.
 
 ### 2.1. Сводная CJM по нескольким интервью
 
@@ -133,14 +134,14 @@ result of several teams' work.
 | Above the line of visibility | status texts on the screen, the employee's answers on the line — the client's experience and the front line |
 | Behind the line of visibility | the queue of applications by the regulation, the systems used, other units' actions |
 
-Two standard blueprint rows not in the course templates (вывод, не из курса): a **line of interaction** between the
+Two useful blueprint rows: a **line of interaction** between the
 client's actions and the front line, and **physical evidence** — what the client holds or sees at each step (screen,
 SMS, letter, document, card, sign in the branch).
 
 The «общая схема сервиса» includes: the IT tools of the point; the processes that produce the result; instructions,
 scripts, policies; processes that affect the employee (training, onboarding).
 
-**Steps of building:**
+**Steps of building (when a blueprint is needed):**
 1. **Interviews (or observation) with internal experts** from the units that affect the touchpoint: understand the
    processes, procedures, specialists' actions. The result is an understanding of all processes behind the line of
    visibility. Not a scheme drawn from instructions and not a survey of clients.
@@ -166,6 +167,6 @@ CJM and blueprint may be developed in parallel when that makes the evidence gap 
 - a weak link between the pain and the business metric: the metric is declared but the map does not show where it
   fails.
 
-Places where a delay or a failure usually hides (вывод, не из курса, as hypotheses to check in the expert interviews):
+Places where a delay or a failure may hide (hypotheses to check in expert interviews or other evidence):
 hand-offs between units, queues, a status that is not updated or not shown to the client, documents requested again,
 no owner for a step.

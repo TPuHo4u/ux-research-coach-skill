@@ -1,4 +1,7 @@
-# ux-research-coach — design spec (2026-10-22)
+# ux-research-coach — historical design spec (2026-10-22)
+
+> This document describes the former course-context build. The current skill is general-purpose; see
+> `dev/review/practical-interview-matrix.md` for the focused acceptance matrix.
 
 Owner: Dmitry. Owner's words 2026-10-21: «по завершении всего сделай скилл по мотивам курса, а именно он будет
 подготавливать пользователя к глубинным интервью, расшифровывать траскрипты интервью и делать анализ - отчет, посик

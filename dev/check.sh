@@ -13,6 +13,7 @@ desc=re.search(r'^description:\s*(.+)$',fm,flags=re.M).group(1).strip()
 assert re.fullmatch(r'[a-z0-9-]+',name), 'bad name: '+name
 assert len(fm)<=1024, 'frontmatter too long: %d'%len(fm)
 assert desc.startswith('Use when'), 'description must start with "Use when"'
+assert ': ' not in desc and ' #' not in desc, 'description contains an unsafe plain-scalar token'
 print('frontmatter ok: name=%s, %d chars'%(name,len(fm)))
 PY
 # Course locators must not appear in the knowledge (interview «расшифровка/транскрипт» are domain words and allowed).

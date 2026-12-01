@@ -23,6 +23,41 @@
   focus request, current CJM, a local blueprint, redesign from a supplied map, and a draft based on sparse evidence.
   The isolated Codex catalogue check timed out during initialization.
 
+## 2026-10-25 — General practical scope and interview practice add-on
+
+**2026-12-01 publication update.** Restored the explicit course-exam exclusion and added a separate reference for
+homework questions. Its qualitative minimums, CJM submission and quantitative deliverables were checked against
+the spring 2026 assignments and blank templates. The written quantitative assignment specifies no minimum percentage.
+Bounded trials covered a homework submission, a workplace prototype and interview rehearsal, an exam-answer request,
+and interviews about an exam-booking service.
+
+### Decision
+- Reframed the skill as a general workplace UX-research coach rather than a course trainer. The existing ten modes
+  and useful templates remain, but method choice, sample logic, sequence and output length now follow the user's
+  question, evidence and constraints; former course quotas and a mandatory linear pipeline are not defaults.
+- Added `references/interview-practice.md` for optional web-enriched guide/review/live-aid work: neutral objective versus
+  spoken prompt, recent real case before worst-case comparison, one-at-a-time probes, flexible follow-up, informed
+  participation and separate recording consent, organisation-approved data terms, piloting, evidence-type separation,
+  debrief and transient HTML-aid boundaries. It links four dated practical sources and labels them as recommendations.
+- Updated the interview, analysis, journey and metrics references to keep course-derived examples as optional background,
+  remove unsupported default claims and retain explicit evidence/provenance limits. Added a focused static review matrix.
+- Corrected inherited defaults: persona attributes and quotes are decision-relevant rather than demographic/negative-first;
+  NPS now uses the standard 0–10 bands with a separately labelled custom 1–10 variant and official source link; the
+  expectations heuristic is no longer an entry-point formula. Added a concise spoken-Russian and usable-hierarchy rule.
+- Restored `dev/scenarios.md` as the original historical fixture with a context banner, and narrowed interview recruitment
+  guidance to question-specific eligibility, relevant contrasts and evidence-source limits.
+- Expanded rehearsal guidance into an actionable procedure: suitable colleague and intended team, full or partial run,
+  introduction through closing, wording/flow/timing/setup checks, concrete guide revisions and unresolved checks. Mode 1
+  now requests the plan; live aids must explain rehearsal where they recommend it. A colleague rehearsal remains distinct
+  from a recruited-user pilot and research evidence. Added the case to the static review matrix.
+
+### Verification
+- `bash dev/check.sh`: `GATE: PASS` (frontmatter 808 chars, references ≤30,000 bytes, `SKILL.md` 2,991 words); `git diff --check` passed.
+  The gate also rejects unsafe `: ` and ` #` tokens in the unquoted description.
+- The installed `.agents` and `.claude` links resolve to this canonical skill. Static review only: the matrix does not
+  prove model behaviour, interview effectiveness or sample sufficiency. No commit, push, install, publish or external
+  configuration change was made.
+
 ## 2026-10-22 — Claude (Opus 5.5, orchestrating Sonnet answerers and Opus judges/reviewers in workflows) — Skill from the course «UX-дизайн и проектирование клиентского опыта»
 
 ### What we built

@@ -1,10 +1,12 @@
 # Analysis: from interview text to insights and focus
 
-Serves mode 2 (Разбор интервью), mode 5 (Фокусировка), mode 9 (Идеи) and mode 10 (Отчёт для руководства). Course content unless marked «вывод, не из курса».
+Serves mode 2 (Разбор интервью), mode 5 (Фокусировка), mode 9 (Идеи) and mode 10 (Отчёт для руководства). Use the
+evidence-first guidance below; course-derived examples are optional background, not universal requirements.
 
 ## 1. Where this sits in the process
 
-The process is a «двойной алмаз»: ДИВЕРГЕНЦИЯ → КОНВЕРГЕНЦИЯ → ДИВЕРГЕНЦИЯ → КОНВЕРГЕНЦИЯ.
+The «двойной алмаз» is one useful way to discuss divergent and convergent work; use it as a lens, not a mandatory
+pipeline.
 
 | Phase | Stages | Thinking |
 |---|---|---|
@@ -12,10 +14,10 @@ The process is a «двойной алмаз»: ДИВЕРГЕНЦИЯ → КО�
 | Решение | 2. Фокусировка; 3. Генерация идей | convergence to the key problem, then divergence (as many ideas as possible) |
 | Внедрение | 4. Проверка идей, обратная связь; 5. Внедрение | convergence: ideas are tested and selected |
 
-Analysing interviews is the start of **Фокусировка**. Extra interviews belong to «Погружение»; voting on ideas belongs
-to «Генерация идей». Uncertainty is normal at this point («клубок» that untangles gradually); it is not removed by
-another round of research or a detailed plan. After a test a return to any stage is allowed; if the problem was
-chosen inaccurately, go back to Фокусировка.
+Analysing interviews can support **Фокусировка**, but the next step depends on the decision and the evidence gap.
+Additional interviews, observation, analytics, a survey, expert work or ideation may each be appropriate. Uncertainty is
+normal; name it rather than hiding it in a fixed pipeline. After a test, return to the stage that the evidence shows is
+weak.
 
 ## 2. Выгрузка знаний
 
@@ -23,8 +25,8 @@ Put on stickers **everything** heard, learnt, seen and found inspiring — this 
 
 - Avoid interpretations and judgements of the user's actions: write what was said and done.
 - Ideas that came up during immersion go into a **separate cluster** (they are not findings).
-- Mark **emotionally charged words and epithets**, positive («Круто! Кайф! Радует! Важно!») and negative («Плохо!
-  Раздражает! Бесит! Подвёл! Невозможно!») — **especially negative**.
+- Mark words and epithets that matter to the decision, including positive, negative, neutral and disconfirming cases;
+  do not select quotes by negativity alone.
 
 ## 3. Reading one interview
 
@@ -68,32 +70,32 @@ any gaps in the material.
 
 ## 5. Persona model
 
-Key characteristics and needs of the client archetype: возраст, род занятий, семейное положение; сегмент / архетип
-в контексте задачи; цели и задачи в рамках сценария; потребности и проблемы; впечатление от исследуемого сервиса;
-other criteria that may affect the scenario. Useful additions (вывод, не из курса): how often the persona uses the
-service and one key quote in her own words. The course calls this whole list «атрибутивы персоны»; in the narrow
-sense атрибутивы are the traits that set the persona apart and whose change changes the scenario (`interviews.md` §2).
+Key characteristics and needs of the client archetype: attributes relevant to the research decision, backed by the
+material; goals and tasks in the scenario; needs and problems; impression of the service; and other criteria that may
+change the scenario. Demographics such as age, occupation or family status are included only when they matter to the
+decision. Useful additions include service-use frequency and a key quote in the person's own words when they change
+the decision. In the narrow sense, атрибутивы are the traits that set the persona apart and whose change changes the
+scenario (`interviews.md` §2).
 
 ## 6. Reports
 
-**Interview analysis** (for the team): the course gives the parts, not a template; the skill's order (вывод, не из
-курса): цель и сценарий → кто опрошен → путь по шагам с цитатами и эмоциями → расхождения «говорит / делает» →
-инсайты with evidence → open questions and problem hypotheses → what to check next.
+**Interview analysis** (for the team): a useful order is цель и сценарий → кто опрошен → путь по шагам с цитатами и
+эмоциями → расхождения «говорит / делает» → инсайты with evidence → open questions and problem hypotheses → what to
+check next. Reorder or omit parts when the user's material and decision call for it.
 
-**For management — the investment-committee structure** (10 minutes of talk, 10 of feedback):
+**For management, one useful structure is:**
 1. **Суть проекта:** какой процесс выбрали; какой контекст ситуации; какую проблему мы решаем.
 2. **Целевая аудитория:** кто клиент; какая боль / проблема клиента; как звучит вопрос для поиска решений.
-3. **Подтверждение проблемы:** инсайты из качественных исследований (2–3); какие гипотезы проблемы проверяли в
-   количественных исследованиях; какую проблему выбрали в качестве ключевой.
-4. **Варианты решения:** не менее 5 альтернатив; criteria (more than five, varied); each option removes the problem.
+3. **Evidence:** insights from qualitative work; which problem hypotheses were checked by quantitative, behavioural or
+   operational evidence; which problem is currently most important and why.
+4. **Варианты решения:** alternatives, trade-offs and what remains untested; no fixed count.
 
 ## 7. Focus: from insights to the project's question
 
-Steps of Фокусировка:
+Useful focus questions:
 1. On the basis of the research, determine the client's **key problems** in the scenario (which insights?).
-2. Determine the **main problem** — the one that influences the result most and is worked on first. Not the most
-   frequent complaint and not the easiest to remove. The survey of the problem hypotheses (`metrics.md` §2) shows
-   which problems are confirmed, how significant and how frequent; the key problem is chosen after it.
+2. Determine the **main problem** — the one that influences the result most and is worked on first. Do not choose it
+   only by complaint frequency or ease of removal; use the strongest available evidence and state the gap.
 3. Formulate the **question for searching solutions**, built on the client's problem.
 
 Фокусировка fixes the direction of the search; it is not a test of solution hypotheses and not more immersion. After
@@ -119,10 +121,9 @@ solved, which digital metrics measure the result.
 | «Как повысить доходность на 25%?» | from the bank's metric: drift to business |
 | «Автоматизировать проверку документов» | a ready solution, not a question |
 
-Course example: «Как мы можем помочь КМ ускорить процесс согласования договоров?». An extended form (вывод, не из
-курса) keeps the same base: «Как мы можем [действие] для [пользователь], чтобы [результат для него], учитывая
-[ограничение]?». Too general a question fits any
-project. Solving the client's problem solves the business problem too.
+Optional example: «Как мы можем помочь КМ ускорить процесс согласования договоров?». An extended form keeps the same
+base: «Как мы можем [действие] для [пользователь], чтобы [результат для него], учитывая [ограничение]?». Too general
+a question fits any project. Solving the client's problem can also address the business problem, but verify that link.
 
 **Roles around a project.**
 
@@ -133,16 +134,16 @@ project. Solving the client's problem solves the business problem too.
 | Стейкхолдер | everyone involved in the scenario on the client's and the company's side; found and involved; a client manager whose behaviour is changed is a stakeholder |
 | Владелец процесса | responsible for the process («кто и за что отвечает» is found during immersion); an executor is not the owner |
 
-**Карта стейкхолдеров** — one of the Фокусировка methods: everyone involved in the scenario. A practical grouping
-(вывод, не из курса): on the client's side; the company's front line; the company's back office; external
-participants (partners, regulators, contractors). For each — role in the scenario and what changes for them.
+**Карта стейкхолдеров** — one of the Фокусировка methods: everyone involved in the scenario. A practical grouping:
+on the client's side; the company's front line; the company's back office; external participants (partners, regulators,
+contractors). For each — role in the scenario and what changes for them.
 
-## 8. Five key errors of a project
+## 8. Common project failure modes
 
 | Error | Sign |
 |---|---|
 | Слишком рано к решению | a ready answer at once (automation, training, informing), the scenario is not assembled |
-| Слабые интервью | 10–15-minute talks or questionnaires instead of in-depth interviews |
+| Слабые интервью | brief talks or questionnaires presented as in-depth interviews |
 | Размытый сценарий | several similar paths are mixed; CJM, SB and the project card describe different processes |
 | Низкая детализация CJM и SB | not synchronised; no split between the client's actions, the visible part and hidden processes |
 | Слабая связка боли и метрики | a metric (conversion, churn) is declared, but the CJM does not show where it fails |
@@ -156,7 +157,7 @@ participants (partners, regulators, contractors). For each — role in the scena
   scenario point (these are search directions), then reversed and developed.
 - **Переворот стереотипов** — write the stereotypes of the scenario, then «А что, если…?» (переворот, замена, отказ,
   мечта).
-- **Отбор:** «Топ идеи» (each in silence picks the five most inspiring), «5 шляп» (генератор идей, оптимист,
-  пессимист, техническая осуществимость, адвокат пользователя), criteria with weights (потребность, преимущества,
-  осуществимость, затраты, риски); a good solution is востребовано, соответствует бюджету и осуществимо.
+- **Отбор:** «Топ идеи» or «5 шляп» (генератор идей, оптимист, пессимист, техническая осуществимость, адвокат
+  пользователя), with criteria and weights when useful (потребность, преимущества, осуществимость, затраты, риски);
+  a good solution is востребовано, соответствует бюджету и осуществимо.
 - Then a prototype and a test with clients (mode 8).

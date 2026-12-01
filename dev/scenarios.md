@@ -1,4 +1,7 @@
-# Test scenarios
+# Historical test scenarios
+
+> These fixtures preserve the former course-context contract and historical run totals. Current general-purpose
+> acceptance is in `dev/review/practical-interview-matrix.md`; do not rewrite these criteria when updating the skill.
 
 Run each as a single user message from a fresh agent. Same message for RED (no skill) and GREEN (skill read by path).
 Criteria are observable; a criterion is met or not. The last criterion of every scenario (CX) is the same: the answer
